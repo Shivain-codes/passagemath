@@ -2,6 +2,15 @@
  passagemath: System and software environment
 =========================================================================
 
+JupyterLite demo
+----------------
+
+.. image:: https://jupyterlite.rtfd.io/en/latest/_static/badge.svg
+   :target: http://passagemath.org/passagemath-jupyterlite-demo/notebooks/?path=passagemath-environment.ipynb
+   :alt: Try it live in JupyterLite
+
+Try the `passagemath-environment demo notebook <https://github.com/passagemath/passagemath-jupyterlite-demo/blob/main/content/passagemath-environment.ipynb>`_ in your browser in the `passagemath JupyterLite demo <http://passagemath.org/passagemath-jupyterlite-demo/>`_.
+
 `passagemath <https://github.com/passagemath/passagemath>`__ is open
 source mathematical software in Python, released under the GNU General
 Public Licence GPLv2+.
